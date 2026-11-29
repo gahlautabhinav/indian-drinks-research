@@ -1341,3 +1341,13 @@ Sources: Arjun et al. full text https://www.academia.edu/76485333/Method_of_prep
 - Added SRC-359 for the current institutional directory and expanded the voucher audit / ASM-GAP-002 with a staged enquiry plan. No contact was sent; no custody, crosswalk or specimen re-identification is claimed.
 
 Sources: SRC-138; SRC-359; https://mntrc.in/wp-content/uploads/2024/07/015%20Acd%20Edtr%20Prof%20Jashodeb.pdf ; https://www.rgu.ac/Research_Department_Zoology ; https://lumdingcollege.org/Lumding%20College%20PO%20couse%20out%20come.pdf ; https://www.lumdingcollege.org/criterion/3.5.1.pdf.
+
+
+## 29 November 2026 — Botanical occurrence cross-check for Judima starter taxa
+
+- Added four distinct botanical references SRC-360–SRC-363: 1938 *Flora of Assam* (Cachar vernacular/distribution for *Acacia pennata*); BSI “ASSAM” historical herbarium catalogue (Gustav Mann 465, accession 13453, *Hedyotis scandens*, Plains of Assam, Dec 1877); ICAR 2002 betelvine germplasm table (Karbi pan APb 7 and Khasi pan APb 8 from Diphu); and Smithsonian NMNH specimen record for *Buddleja asiatica* collected in Assam in 1890.
+- Taxonomic crosswalk: Kew POWO accepts *Dimetia scandens* and lists *Hedyotis scandens* as its synonym. Preserve the historic catalogue determination and current accepted name separately.
+- Evidence boundary: none of the four records supplies a confirmed Dima Hasao village/site for the plant collection. Cachar in the 1938 flora is a broad district-level historical entry; Diphu is not Dima Hasao; “Assam” and “Plains of Assam” are not district-specific. These records contextualise taxon occurrence but do not identify JA-1–JA-4 or prove starter use.
+- Updated the SRC-138 audit with a four-taxon evidence matrix. No new production locality, producer or recipe edge created. ASM-GAP-002 and ASM-GAP-061 remain Open. No contact made.
+
+Sources: SRC-360; SRC-361; SRC-362; SRC-363; https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A77127922-1.
