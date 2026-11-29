@@ -1309,3 +1309,14 @@ Source: https://www.researchgate.net/publication/366784741_Documentation_of_Trad
 - Updated ASM-GAP-002 with these source-specific distinctions. No canonical recipe, plant-use claim or producer locality has been standardised; seek community validation and herbarium voucher crosswalks.
 
 Sources: SRC-001; SRC-002; SRC-020; SRC-049; SRC-098; SRC-306; Kew POWO Hedyotis scandens and Hedyotis diffusa taxon pages.
+
+
+## 29 November 2026 — Arjun et al. (2014) JA-1–JA-4 voucher custody and crosswalk audit
+
+- Recovered the full text of Arjun, Verma & Prasad (2014), *International Food Research Journal* 21(2):463–470, including Methods, Figure 2 caption and voucher statement.
+- The article names four plant taxa: *Piper betle*, *Buddleja asiatica*, *Hedyotis scandens* and *Acacia pennata*. Figure 2 labels its photo panels (a)–(d) in that same order. However, the text only says voucher specimens JA-1, JA-2, JA-3 and JA-4 were deposited; it does not map any code to any taxon. Do not infer that JA-1=Piper, JA-2=Buddleja, etc. from the image order or prose order.
+- Corrected repository description: the paper states deposition in the Department of Zoology, Lumding College. It does not call this a separately named herbarium or give accession details, specimen formats, collector numbers, locality/date, current custodian or custody continuity.
+- Lumding College's current official Zoology Department profile and teaching staff page provide an institutional enquiry route. These pages do not establish that the 2014 vouchers remain at the college. No email or phone contact has been made.
+- Updated SRC-138, its detailed audit, ASM-GAP-002 and this log. No taxon-to-voucher crosswalk or specimen locality was invented.
+
+Sources: Arjun et al. full text https://www.academia.edu/76485333/Method_of_preparation_and_biochemical_analysis_of_local_tribal_wine_Judima_an_indegenous_alcohol_used_by_Dimasa_tribe_of_North_Cachhar_Hills_district_of_Assam_India ; Lumding College Zoology Department https://www.lumdingcollege.org/department-profile.php?did=20 ; Lumding College teaching staff https://www.lumdingcollege.org/teachingstaff.php.
