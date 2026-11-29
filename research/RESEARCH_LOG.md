@@ -1371,3 +1371,14 @@ Sources: SRC-364; SRC-365; https://bsi.gov.in/rc-page/en?rcu=130%2C57; https://b
 - Added SRC-366 and SRC-367; expanded the SRC-138 plant-occurrence audit with a distinction between historical herbarium occurrence, local ethnobotanical voucher, and Judima-specific starter-use evidence. No PM-290=JA-x mapping, no new producer/place production edge, and no universal recipe claim created. ASM-GAP-002 and ASM-GAP-061 remain Open. No institution or individual contacted.
 
 Sources: SRC-366; SRC-367; https://www.academia.edu/32918561/Phytoresources_from_North_Cachar_Hills_of_Assam_India_VII_Semi_domesticated_and_protected_plants ; https://doi.org/10.22244/rheedea.2022.32.01.06.
+
+
+## 29 November 2026 — Dimasa ethnobotany cross-check: *Piper betle* Parbo 263 and *Albizia myriophylla* Judima starter account
+
+- Reviewed Parbo & Kumar (2021), a Dimasa ethnobotanical field study covering 18 villages across Maibang, Langting, Diyungbra and Umrangso, with fieldwork stated as August 2015–May 2017. Methods state collected plant herbaria were submitted to NERIST Department of Forestry.
+- Table 3 records *Piper betle* L. as Parbo 263, local name Mitzi, with edible/cultural uses: leaf chewed with *Areca catechu* and offered in puja. The table does not assign the specimen to a named village or provide a specimen collection date/locality. It is not a Judima starter-use record.
+- The same article separately describes Judima starter preparation using dried/powdered *Albizia myriophylla* bark mixed with rice powder to form sun-dried biscuits. This is a materially different account from *Acacia pennata*-centred Humao descriptions in SRC-138 and SRC-001. Preserved as source-specific variation; no synonymy or error assumed.
+- Quality issue: abstract reports 62 respondents, Results reports 84 interviewees. Logged the discrepancy rather than selecting one number. No named household, batch or village is attached to the *Albizia* recipe passage.
+- Added SRC-370 and updated the SRC-138 plant evidence audit. No Piper-to-Judima edge, village-level Piper collection locality, or JA-code crosswalk created. ASM-GAP-002 and ASM-GAP-061 remain Open. No contact made.
+
+Source: SRC-370; https://opensciencepublications.com/fulltextarticles/JPSR-2349-2805-8-206.html.
