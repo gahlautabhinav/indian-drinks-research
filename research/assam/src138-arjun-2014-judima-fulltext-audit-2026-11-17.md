@@ -31,9 +31,20 @@ The paper lists four plant species collected from “different locations” in N
 3. *Hedyotis scandens* — leaves
 4. *Acacia pennata* — leaves (the preparation narrative separately mentions its bark)
 
-The paper states that the plant materials were identified/authenticated by Dr J. Arjun of Lumding College and that voucher specimens **JA-1, JA-2, JA-3 and JA-4** were deposited in the Department of Zoology, Lumding College. It does not supply a voucher-to-species crosswalk in the accessible text, herbarium accession numbers beyond those labels, collection coordinates, collection dates, collector-specific field numbers, or plant-by-locality distribution. Do not infer the JA-number-to-species order from the order of the list unless the original voucher register is recovered.
+The paper states that the plant materials were identified/authenticated by Dr J. Arjun of Lumding College and that voucher specimens **JA-1, JA-2, JA-3 and JA-4** were deposited in the Department of Zoology, Lumding College. It does not supply a voucher-to-species crosswalk in the accessible text, accession numbers beyond those labels, collection coordinates, collection dates, collector-specific field numbers, or plant-by-locality distribution. Figure 2 captions the photographs in this order: (a) *Piper betle*, (b) *Buddleja asiatica*, (c) *Hedyotis scandens*, and (d) *Acacia pennata*. This is a photographic panel order only; the article does not state that JA-1 through JA-4 follow that sequence. Do not infer the JA-number-to-species order from either the plant-list order or Figure 2 order unless the original voucher register is recovered.
 
-## 4. Analytical methods actually described
+**Repository wording matters:** the paper says the vouchers were deposited in the **Department of Zoology, Lumding College**. It does not identify a separately named herbarium, formal accession series, curator or current custodian. The correct archive description is therefore “departmental voucher deposit reported by the article; present custody and accession status unverified,” not “herbarium specimens confirmed.”
+
+## 4. Institutional follow-up route and custody status (29 November 2026)
+
+Lumding College's current official Zoology Department profile lists a present Head of Department and faculty contacts. This provides a plausible institutional starting point for asking whether the department retains the JA-1–JA-4 voucher register or the physical specimens, but it does not prove historical custody or continuity from the 2014 deposit. The article's corresponding author/first author is Dr Jashodeb Arjun; prior archive research records his later departure from Lumding College. No contact has been made and no response or custody confirmation is claimed.
+
+Official department page: https://www.lumdingcollege.org/department-profile.php?did=20
+Official teaching-staff page: https://www.lumdingcollege.org/teachingstaff.php
+
+Request should ask for: (1) voucher register entry for JA-1 to JA-4; (2) taxon-to-code crosswalk; (3) collector number and collection locality/date for each specimen; (4) whether each specimen is a herbarium sheet, preserved plant material or other voucher; (5) present custodian/storage location; and (6) any determination notes or subsequent redeterminations.
+
+## 5. Analytical methods actually described
 
 - Ethanol: decanted Judima centrifuged at 5,000 rpm for 25 minutes at 4°C; supernatant used. Chromic-acid colorimetric method, with a 1% ethanol standard curve; absorbance read at 600 nm.
 - Turbidity: absorbance/optical density at 640 nm against water.
@@ -45,7 +56,7 @@ The paper states that the plant materials were identified/authenticated by Dr J.
 - PBMC cytotoxicity: paper states PBMCs were collected from mice, 1×10^6 cells/ml seeded in 24-well plates, treated with different Judima concentrations for 12 hours, then MTT assay. Ethanol 50% and 100% were comparators. This is an in-vitro mouse-cell assay, not a human clinical safety study.
 - The methods section does **not** provide a clear protocol for the microbial-load counts that appear in Table 2. It also does not provide a clear beverage batch count, independent batch sampling plan, or detailed beverage-sample provenance.
 
-## 5. Reported Judima values — source-specific, not a product specification
+## 6. Reported Judima values — source-specific, not a product specification
 
 Table 2 reports:
 
