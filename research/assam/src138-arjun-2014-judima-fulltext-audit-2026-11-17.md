@@ -287,3 +287,29 @@ These sources strengthen the occurrence/ethnobotany side of the *Acacia pennata*
 The four records are complementary but not interchangeable. PM-290 is not JA-1–JA-4; 551 P is not a Judima voucher; and a taxon’s local occurrence or food use does not independently establish its use in starter culture. No taxon-to-JA-code crosswalk, new producer locality, or recipe standardisation is created. ASM-GAP-002 and ASM-GAP-061 remain Open.
 
 Sources: SRC-001; SRC-138; SRC-366; SRC-367; https://www.academia.edu/32918561/Phytoresources_from_North_Cachar_Hills_of_Assam_India_VII_Semi_domesticated_and_protected_plants ; https://doi.org/10.22244/rheedea.2022.32.01.06.
+
+
+## 29 November 2026 — Dimasa-wide ethnobotanical cross-check: *Piper betle* and an alternative Judima starter account (SRC-370)
+
+Parbo & Kumar (2021), “Ethnobotany: The Ethnicity of the Dimasa Kachari, Dima Hasao, Assam, India,” reports a field study of Dimasa Kachari plant knowledge across 18 villages associated with Maibang, Langting, Diyungbra and Umrangso. Fieldwork is stated as August 2015–May 2017. The methods say collected plants were prepared as herbarium specimens and submitted to the Department of Forestry, North Eastern Regional Institute of Science and Technology (NERIST), Arunachal Pradesh.
+
+### *Piper betle*: Dimasa ethnobotanical record, not Judima starter evidence
+
+Table 3 records *Piper betle* L. as “Parbo 263”, local name “Mitzi” (code C), use category Edible/Cultural. The listed uses are chewing the leaf with *Areca catechu* and offering the leaf to God in traditional puja. The article does not allocate Parbo 263 to one of the 18 villages, provide a collection date/locality for this specimen, or identify its herbarium accession beyond the general statement that collected plant herbaria were submitted to NERIST Forestry. It does not identify *Piper betle* as a Judima/Humao starter ingredient.
+
+### A distinct Judima starter account: *Albizia myriophylla*
+
+In its cultural discussion, the same paper describes Judima preparation using dried and powdered *Albizia myriophylla* bark mixed with rice powder, formed into biscuits and sun-dried; a portion of the biscuit is then mixed with cooled cooked rice for fermentation. It further says *Albizia myriophylla* (themra) is used for Judima and juharo and is rarely available, with interior villagers occasionally selling it.
+
+This is an important source-specific variation against the *Acacia pennata* / Thempra-centred Humao accounts in Arjun et al. (2014; SRC-138) and Sarmah et al. (2022; SRC-001). Do not infer that *Albizia myriophylla* and *Acacia pennata* are synonyms or that one account is necessarily erroneous. The 2021 article's method does not name the household, village, batch or informant responsible for the Judima recipe passage, so this is a documented Dimasa account at district/community scope, not a village-specific recipe record.
+
+### Quality and provenance caveats
+
+- The abstract states 62 respondents, while the Results section states 84 interviewees. Preserve this as an unresolved internal inconsistency; do not choose one count without author clarification.
+- The article's study geography is four towns and 18 villages collectively. The *Piper betle* table entry is not mapped to any one village.
+- “Parbo 263” is a published table code, not a verified external herbarium accession or a JA-series voucher.
+- No link between Parbo 263 and JA-1–JA-4 is established. No *Piper betle* Judima starter-use edge or new production locality is created.
+
+Effect on the plant audit: the evidence base now contains a local Dimasa ethnobotanical record for *Piper betle* and a separate reported *Albizia myriophylla* Judima starter account. ASM-GAP-002 and ASM-GAP-061 remain Open pending primary voucher inspection, locality allocation and community/author validation.
+
+Source: SRC-370; https://opensciencepublications.com/fulltextarticles/JPSR-2349-2805-8-206.html.
