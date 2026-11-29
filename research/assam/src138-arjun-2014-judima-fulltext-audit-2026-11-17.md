@@ -181,3 +181,44 @@ Official sources:
 - RGU Zoology research page: https://www.rgu.ac/Research_Department_Zoology
 
 No contact has been made. No voucher custody, taxon crosswalk or new locality is claimed.
+
+
+## 9. Independent botanical-record cross-check of the four named taxa (29 November 2026)
+
+This pass searched historical Assam floras, regional herbarium catalogues, ICAR germplasm records and a museum specimen catalogue. The records below improve regional botanical context but do **not** resolve the JA-1–JA-4 crosswalk or establish that all four taxa were collected at a named North Cachar Hills locality.
+
+### 9.1 *Acacia pennata* — historical Cachar flora record
+
+Kanjilal & Kanjilal, *Flora of Assam*, Volume II (1938), describes *Acacia pennata* Willd., gives “Suji-phang” as a Cachar vernacular name, and includes Cachar in a broad distribution list alongside Darrang, Kamrup, Sibsagar, Sylhet, Garo Hills, Khasi Hills and Goalpara. This is the strongest taxon-specific regional lead found in this pass. The entry supplies no collection number, coordinates, village, or precise site within Cachar; it must not be rewritten as a Dima Hasao/North Cachar Hills specimen record or as proof of Humao use.
+
+### 9.2 *Piper betle* — Assam germplasm records
+
+The 2002 ICAR/AICRP technical bulletin *Genetic Resources of Betelvine in India* records “Karbi pan” from Diphu, Assam (APb 7), and “Khasi pan” from Diphu, Assam (APb 8), in its Assam germplasm table. It also lists accessions from Jorhat, Nagaon, Dhubri and Goalpara. This establishes a regional cultivation/germplasm context for betelvine, but not a Dima Hasao collection, a Dimasa starter ingredient, or the identity of any JA voucher. Diphu is not to be conflated with Dima Hasao.
+
+### 9.3 *Buddleja asiatica* — museum specimen metadata
+
+A Smithsonian Learning Lab catalogue record for NMNH Botany specimen 14542790 (barcode 03164782) records *Buddleja asiatica* collected in Assam in 1890 by J. C. Prazer. The catalogue locality is only “Assam, India”; no district or village is given. It is therefore Assam-wide historical occurrence evidence, not a North Cachar Hills match. The specimen is not linked to the Judima study.
+
+### 9.4 *Hedyotis scandens* — historical BSI herbarium catalogue
+
+Verma, Roy & Sinha (2013), in their catalogue of Gustav Mann's historical holdings at the BSI “ASSAM” herbarium, list *Hedyotis scandens* Roxburgh from the Plains of Assam, December 1877, collector Gustav Mann 465, accession 13453. Kew POWO currently accepts *Dimetia scandens* (Roxb.) R.J.Wang and lists *Hedyotis scandens* as a synonym. Preserve the historical determination as printed in the catalogue and record the accepted-name crosswalk separately. “Plains of Assam” is not a Dima Hasao locality.
+
+### 9.5 Taxon-level evidence matrix and decision
+
+| Arjun et al. taxon | Botanical record located | Geographic resolution | Judima link |
+|---|---|---|---|
+| *Acacia pennata* | 1938 *Flora of Assam*; Cachar vernacular and broad distribution | Cachar at broad historical regional level | The Judima paper separately names the taxon; flora does not document beverage use |
+| *Piper betle* | ICAR germplasm bulletin; APb 7 and APb 8 from Diphu | Diphu, Assam | No Judima-use link in bulletin |
+| *Buddleja asiatica* | Smithsonian NMNH specimen record, 1890 | Assam only | No Judima-use link in catalogue |
+| *Hedyotis scandens* / *Dimetia scandens* | BSI ASSAM catalogue; Mann 465, accession 13453 | Plains of Assam | No Judima-use link in catalogue |
+
+**Decision:** botanical plausibility and historical Assam presence are better supported than before, but the evidence is not sufficiently localised to validate all four as North Cachar Hills collection records. No new village, producer, recipe variant, or taxon-to-voucher edge is added. The next decisive evidence remains the original JA voucher register/labels or an independently catalogued specimen with precise collection locality. ASM-GAP-002 and ASM-GAP-061 remain Open.
+
+### Sources registered
+
+- SRC-360 — Kanjilal & Kanjilal (1938), *Flora of Assam*, Vol. II.
+- SRC-361 — Verma, Roy & Sinha (2013), Gustav Mann collection catalogue at BSI “ASSAM”.
+- SRC-362 — Maiti & Saikia (2002), ICAR betelvine germplasm bulletin.
+- SRC-363 — Smithsonian NMNH Botany specimen record, *Buddleja asiatica*, Assam, 1890.
+
+No institution or author was contacted in this pass; no specimen custody or JA-code crosswalk is claimed.
