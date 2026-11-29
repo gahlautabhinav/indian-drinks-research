@@ -153,3 +153,31 @@ Gogoi (2016), now SRC-345, describes a different source-specific method: Thembra
 The live IP India record for application 643 (SRC-346), checked 25 November 2026, reports Judima registered in Class 33, applicant displayed as “DIMAJIK HOSOM,” applicant address at Dibarai, Haflong, Dima Hasao, Assam, and “Geographical Area: Assam.” It lists a GI Journal copy, Statement of Case, Map and List of Producers among application documents. The official page's document controls did not expose a retrievable PDF URL during this pass, so the registered detailed production specification, map and producer list remain uninspected. Secondary sources such as the CII booklet list YADEM as applicant/registered proprietor; do not silently equate YADEM with the current registry display “DIMAJIK HOSOM.” See SRC-345/SRC-346 audit.
 
 No voucher-to-taxon crosswalk or current custody claim has been added. No village-level production edges were created.
+
+
+## 8. Institutional custody enquiry: current Lumding College routing (29 November 2026)
+
+The current official Lumding College pages provide a practical enquiry route, but not proof of voucher custody:
+
+- The current Zoology Department profile lists Dr Sanghamitra Das (Bose) as Associate Professor & Head of Department, alongside Dr Satyajit Das, Dr Abhishek Mazumder and Dr Deborah Daolagupu.
+- The current college staff directory lists Shaleh Akram as Botany Department HOD, with Rantumoni Sharma and Loknath Chettry as Botany faculty.
+- The general college contact shown on both pages is lumdingcollege@yahoo.in; helpline 03674-263375.
+- The current Zoology roster does not list Dr Jashodeb Arjun. His CV states that he left Lumding College in August 2021, served at Silapathar Science College from September 2021 to March 2023, and joined Royal Global University in April 2023. RGU's official Zoology research page independently lists Prof. Jashodeb Arjun in current research/supervision material.
+
+**Recommended enquiry sequence (not yet sent):**
+1. Write to the Lumding College Principal/general office and current Zoology HoD asking whether the 2014 JA-1–JA-4 register and physical materials are held by the department, and who is the present custodian.
+2. Ask the Botany HOD whether a taxon-to-code crosswalk or re-identification can be undertaken if the specimens or original register are found. The current directory only establishes that a Botany department and HOD exist; it does not establish specimen expertise or prior involvement.
+3. Contact Dr Jashodeb Arjun through his current institutional affiliation / author correspondence route for the original voucher list, field notebook, collection dates/localities and JA-code mapping.
+4. If specimens are located, request images of labels and both sides of each sheet/container before any re-identification. Preserve the original determination and add a later determination as a separate dated record.
+
+The college's published facilities and teaching outcomes include a botanical garden and preparation of herbarium specimens in Botany practicals. This is evidence of botanical teaching activity, not proof that the college maintains a formally accessioned herbarium or that the Judima vouchers are stored there.
+
+Official sources:
+- Zoology Department profile: https://www.lumdingcollege.org/department-profile.php?did=20
+- Current teaching staff directory: https://www.lumdingcollege.org/teachingstaff.php
+- Botany/herbarium preparation course outcomes: https://lumdingcollege.org/Lumding%20College%20PO%20couse%20out%20come.pdf
+- Botanical garden / campus activity evidence: https://www.lumdingcollege.org/criterion/3.5.1.pdf
+- Dr Jashodeb Arjun CV: https://mntrc.in/wp-content/uploads/2024/07/015%20Acd%20Edtr%20Prof%20Jashodeb.pdf
+- RGU Zoology research page: https://www.rgu.ac/Research_Department_Zoology
+
+No contact has been made. No voucher custody, taxon crosswalk or new locality is claimed.
