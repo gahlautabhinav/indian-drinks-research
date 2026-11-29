@@ -1361,3 +1361,13 @@ Sources: SRC-360; SRC-361; SRC-362; SRC-363; https://powo.science.kew.org/taxon/
 - Added a precise request plan for the four taxa and synonyms, historical/current locality terms, JA-1–JA-4 and requested specimen metadata. No new locality, producer or taxon-to-voucher link created. ASM-GAP-002 and ASM-GAP-061 remain Open.
 
 Sources: SRC-364; SRC-365; https://bsi.gov.in/rc-page/en?rcu=130%2C57; https://bsi.gov.in/rc-administrator-staff/en?rcu=130.
+
+
+## 29 November 2026 — North Cachar Hills *Acacia pennata* voucher chain: Retzol PM-290 and Kanjilal 551 P
+
+- Recovered Medhi & Borthakur (2012), *Pleione* 6(1):66–79. The article states that field information was collected during 2007–2009 in different North Cachar Hills localities, now Dima Hasao, and that voucher specimens were deposited in Gauhati University Department of Botany Herbarium (GUBH).
+- Table 2 records *Acacia pennata* (L.) Willd. as PM-290, collected 20-12-2007 at Retzol; Dimasa vernacular name Suji; young shoots/tender pods eaten as vegetable or dry-fish chutney; bark crushed and used as ichthyotoxin. This is named-locality ethnobotanical evidence for the plant, but it does not report Judima/Humao starter use or a named household.
+- Recovered Chetia, Mehmud & Roy (2022), *Rheedea* 32(1):59–100, catalogue of 1,104 U.N. Kanjilal herbarium specimens held at Cotton University. Appendix entry 410 records *Acacia pennata* from “N.C. Hills”, 500 ft, 19-01-1915, collector number 551 P. The label locality is district/region-level only.
+- Added SRC-366 and SRC-367; expanded the SRC-138 plant-occurrence audit with a distinction between historical herbarium occurrence, local ethnobotanical voucher, and Judima-specific starter-use evidence. No PM-290=JA-x mapping, no new producer/place production edge, and no universal recipe claim created. ASM-GAP-002 and ASM-GAP-061 remain Open. No institution or individual contacted.
+
+Sources: SRC-366; SRC-367; https://www.academia.edu/32918561/Phytoresources_from_North_Cachar_Hills_of_Assam_India_VII_Semi_domesticated_and_protected_plants ; https://doi.org/10.22244/rheedea.2022.32.01.06.
