@@ -1331,3 +1331,13 @@ Sources: Arjun et al. full text https://www.academia.edu/76485333/Method_of_prep
 - Updated SRC-138, its detailed audit, ASM-GAP-002 and this log. No taxon-to-voucher crosswalk or specimen locality was invented.
 
 Sources: Arjun et al. full text https://www.academia.edu/76485333/Method_of_preparation_and_biochemical_analysis_of_local_tribal_wine_Judima_an_indegenous_alcohol_used_by_Dimasa_tribe_of_North_Cachhar_Hills_district_of_Assam_India ; Lumding College Zoology Department https://www.lumdingcollege.org/department-profile.php?did=20 ; Lumding College teaching staff https://www.lumdingcollege.org/teachingstaff.php ; Jashodeb Arjun CV https://mntrc.in/wp-content/uploads/2024/07/015%20Acd%20Edtr%20Prof%20Jashodeb.pdf.
+
+
+## 29 November 2026 — Institutional routing for JA-1–JA-4 voucher custody enquiry
+
+- Checked Lumding College's current official Zoology profile and teaching-staff directory. Current Zoology HoD is Dr Sanghamitra Das (Bose); listed faculty are Dr Satyajit Das, Dr Abhishek Mazumder and Dr Deborah Daolagupu. Current Botany HOD is Shaleh Akram; listed faculty include Rantumoni Sharma and Loknath Chettry. College general email and helpline are published on the same official pages.
+- The current roster does not list Dr Jashodeb Arjun. His CV records Lumding College appointment through August 2021, Silapathar Science College from September 2021 to March 2023, and Royal Global University from April 2023 onward. RGU's official Zoology research page also lists Prof. Jashodeb Arjun in research/supervision material.
+- Lumding's Botany course outcomes document includes herbarium specimen preparation as a teaching outcome, and college material documents a botanical garden. These establish relevant teaching capacity and an enquiry route, not a formally accessioned herbarium or the custody of JA-1–JA-4.
+- Added SRC-359 for the current institutional directory and expanded the voucher audit / ASM-GAP-002 with a staged enquiry plan. No contact was sent; no custody, crosswalk or specimen re-identification is claimed.
+
+Sources: SRC-138; SRC-359; https://mntrc.in/wp-content/uploads/2024/07/015%20Acd%20Edtr%20Prof%20Jashodeb.pdf ; https://www.rgu.ac/Research_Department_Zoology ; https://lumdingcollege.org/Lumding%20College%20PO%20couse%20out%20come.pdf ; https://www.lumdingcollege.org/criterion/3.5.1.pdf.
