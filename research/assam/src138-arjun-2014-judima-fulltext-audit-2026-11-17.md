@@ -222,3 +222,33 @@ Verma, Roy & Sinha (2013), in their catalogue of Gustav Mann's historical holdin
 - SRC-363 — Smithsonian NMNH Botany specimen record, *Buddleja asiatica*, Assam, 1890.
 
 No institution or author was contacted in this pass; no specimen custody or JA-code crosswalk is claimed.
+
+
+## 10. BSI digitisation and specimen-recovery pathway (29 November 2026)
+
+A more actionable institutional route emerged from the Botanical Survey of India (BSI), Eastern Regional Centre, Shillong (ASSAM):
+
+1. BSI's official Indian Virtual Herbarium documentation says specimen records can include scientific name, collector, collection number, collection date, herbarium region, locality, habitat and comments, with searches by barcode, taxon, collector, collection number, state and country. This is exactly the metadata needed to distinguish a true North Cachar Hills collection from a generic Assam record.
+2. BSI Annual Report 2024–25 reports ongoing curation/digitisation and metadata preparation at the ASSAM herbarium. It also describes backlog clearance of unidentified sheets, including collection of field-related information when field books are unavailable, data entry and identification.
+3. BSI's official Eastern Regional Centre page lists its Shillong address and public contact route: Scientist-in-charge, Eastern Regional Centre, Lower New Colony, Laitumkhrah, Shillong–793003, Meghalaya; phone 0364-2223971 / 2223618; email hoo-erc@bsi.gov.in (rendered obfuscated on the official page). The centre's stated jurisdiction includes Assam.
+
+### Live database access result
+
+The BSI Virtual Herbarium landing page was accessible and its documented search capabilities were reviewed. Direct opening of the IVH application (ivh.bsi.gov.in) timed out in this pass. Therefore no live query result for the four taxa or North Cachar Hills has been obtained; no “zero specimens found” conclusion is warranted. This is a database access limitation, not evidence of absence.
+
+### Exact BSI catalogue request to pursue
+
+The most efficient enquiry should ask the ASSAM herbarium staff to search both digitised and undigitised/unidentified holdings for:
+
+- Taxa and synonyms: *Piper betle*; *Buddleja asiatica*; *Hedyotis scandens* / *Dimetia scandens*; *Acacia pennata* (including historical combinations/synonyms where relevant).
+- Geographic strings: North Cachar Hills; Cachar; present-day Dima Hasao; Haflong; Mahur; Jatinga; and historical collector/locality variants in field books. Treat these as search terms, not assumed collection sites.
+- Collectors and numbers: J. Arjun / Jashodeb Arjun and JA-1, JA-2, JA-3, JA-4, without assuming that the college vouchers were ever accessioned at BSI.
+- Required output: herbarium acronym, barcode/accession, original determination, current determination, collector, collector number, collection date, verbatim locality, interpreted present-day district, image availability, and whether the sheet is digitised or still in unidentified/backlog holdings.
+
+The official Eastern Regional Centre page lists Scientist-in-charge contact details (hoo-erc@bsi.gov.in; 0364-2223971 / 2223618). No email or call has been made. This is a documented next-step route, not a response or confirmed specimen hit.
+
+### Archive decision
+
+Added SRC-364 (BSI Annual Report 2024–25) and SRC-365 (BSI Virtual Herbarium documentation). No positive specimen match was located in the live database because the application timed out. No new production locality, plant-use edge or JA-code crosswalk is added. ASM-GAP-002 and ASM-GAP-061 remain Open.
+
+Sources: SRC-364; SRC-365; BSI Eastern Regional Centre profile https://bsi.gov.in/rc-page/en?rcu=130%2C57; BSI ERC staff page https://bsi.gov.in/rc-administrator-staff/en?rcu=130.
