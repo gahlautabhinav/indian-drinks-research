@@ -252,3 +252,38 @@ The official Eastern Regional Centre page lists Scientist-in-charge contact deta
 Added SRC-364 (BSI Annual Report 2024–25) and SRC-365 (BSI Virtual Herbarium documentation). No positive specimen match was located in the live database because the application timed out. No new production locality, plant-use edge or JA-code crosswalk is added. ASM-GAP-002 and ASM-GAP-061 remain Open.
 
 Sources: SRC-364; SRC-365; BSI Eastern Regional Centre profile https://bsi.gov.in/rc-page/en?rcu=130%2C57; BSI ERC staff page https://bsi.gov.in/rc-administrator-staff/en?rcu=130.
+
+
+## 29 November 2026 — North Cachar Hills occurrence and voucher evidence for *Acacia pennata* (SRC-366–SRC-367)
+
+### 1. Modern ethnobotanical voucher: PM-290, Retzol, 20 December 2007
+
+Medhi & Borthakur (2012), *Pleione* 6(1):66–79, reports an ethnobotanical study conducted during 2007–2009 in different localities of North Cachar Hills, explicitly equated by the authors with present-day Dima Hasao. The study states that mounted herbarium vouchers were deposited in the Department of Botany, Gauhati University Herbarium (GUBH). Its Table 2 records:
+
+- Taxon as printed: *Acacia pennata* (L.) Willd.
+- Collection number: PM-290.
+- Collection date: 20.12.2007.
+- Verbatim place: Retzol.
+- Dimasa vernacular name: Suji.
+- Reported uses: young shoots/tender pods eaten cooked as a vegetable or in dry-fish chutney; crushed stem bark used as an ichthyotoxin.
+
+This gives a named locality and voucher trail for the plant in the North Cachar Hills study area. It does not report Judima/Humao starter preparation, and it does not map the plant record to a named brewer or household. Do not create a Judima starter-use edge from this source. The reported ichthyotoxic use is an ethnographic record, not a safety recommendation.
+
+### 2. Historical herbarium catalogue: U.N. Kanjilal 551 P, 19 January 1915
+
+Chetia, Mehmud & Roy (2022), *Rheedea* 32(1):59–100, catalogue 1,104 U.N. Kanjilal specimens held in the Herbarium of the Department of Botany, Cotton University. Appendix entry 410 records *Acacia pennata* (L.) Willd. from “N.C. Hills”, 500 ft, collected 19.01.1915, collection number 551 P. The same appendix separately lists a Khasi Hills specimen, confirming that the N.C. Hills entry is a distinct collection record.
+
+The published label locality remains broad (“N.C. Hills”); do not translate it into Haflong, Retzol or any specific village. The catalogue provides a verifiable historical specimen number and institutional collection context, but not a Judima use association.
+
+### 3. Evidence synthesis and effect on the Judima plant audit
+
+These sources strengthen the occurrence/ethnobotany side of the *Acacia pennata* evidence chain:
+
+- 1915: historical U.N. Kanjilal specimen from N.C. Hills (551 P; Cotton University herbarium catalogue).
+- 2007: modern ethnobotanical voucher PM-290 from Retzol, with Dimasa name Suji and documented food/other uses; voucher deposition stated at GUBH.
+- 2014: Arjun et al. independently names *Acacia pennata* as part of the Judima/Humao starter account and reports JA-1–JA-4 vouchers deposited in Lumding College Zoology Department, but does not map the JA codes to taxa.
+- 2022: Sarmah et al. independently describes Thempra/*Acacia pennata* bark in the Dhansiri Humao account.
+
+The four records are complementary but not interchangeable. PM-290 is not JA-1–JA-4; 551 P is not a Judima voucher; and a taxon’s local occurrence or food use does not independently establish its use in starter culture. No taxon-to-JA-code crosswalk, new producer locality, or recipe standardisation is created. ASM-GAP-002 and ASM-GAP-061 remain Open.
+
+Sources: SRC-001; SRC-138; SRC-366; SRC-367; https://www.academia.edu/32918561/Phytoresources_from_North_Cachar_Hills_of_Assam_India_VII_Semi_domesticated_and_protected_plants ; https://doi.org/10.22244/rheedea.2022.32.01.06.
