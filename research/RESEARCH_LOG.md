@@ -1351,3 +1351,13 @@ Sources: SRC-138; SRC-359; https://mntrc.in/wp-content/uploads/2024/07/015%20Acd
 - Updated the SRC-138 audit with a four-taxon evidence matrix. No new production locality, producer or recipe edge created. ASM-GAP-002 and ASM-GAP-061 remain Open. No contact made.
 
 Sources: SRC-360; SRC-361; SRC-362; SRC-363; https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A77127922-1.
+
+
+## 29 November 2026 — BSI ASSAM herbarium digitisation route and catalogue-search limitation
+
+- Reviewed BSI's official Indian Virtual Herbarium documentation: specimen label fields include taxon, collector, collector number, collection date, herbarium region, locality, habitat and comments; search can be filtered by taxon, collector, barcode, collection number, state and country (SRC-365).
+- Reviewed BSI Annual Report 2024–25: the Eastern Regional Centre Shillong (ASSAM) herbarium has ongoing digitisation/metadata work and a separate unidentified-sheet backlog project that includes recovering field-related information where field books are unavailable (SRC-364).
+- The direct IVH application timed out. No live taxon/locality query was completed; absence of search results must not be inferred. The official ERC page lists public institutional contact details; no enquiry was sent.
+- Added a precise request plan for the four taxa and synonyms, historical/current locality terms, JA-1–JA-4 and requested specimen metadata. No new locality, producer or taxon-to-voucher link created. ASM-GAP-002 and ASM-GAP-061 remain Open.
+
+Sources: SRC-364; SRC-365; https://bsi.gov.in/rc-page/en?rcu=130%2C57; https://bsi.gov.in/rc-administrator-staff/en?rcu=130.
