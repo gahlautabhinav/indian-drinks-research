@@ -359,13 +359,24 @@
 - Next technical step: use a browser-capable workflow to inspect the underlying download mechanism or request official PDFs from IP India/applicant. ASM-GAP-026 remains Open.
 
 
-## 2026-10-24 — New technical evidence for Jou Bidwi (SRC-122)
+## 2026-10-24 — New technical evidence for Jou Bidwi (canonical SRC-046)
 - Added Das, Medhi and Tamang (2026), an open-access AMB Express multi-omics study of Jou Bidwi, Sai Mod, Black Rohi Modh and Rohi Modh.
 - Recorded the Jou Bidwi sampling locality as Kaljar, Baksa district, but only as the collection location for one household batch. The authors state that the twelve samples represent single authentic household batches and that triplicates are technical, not independent biological replicates.
 - Preserved the reported ~5.5% v/v ethanol for the sampled Jou Bidwi and pH range across the four study beverages as sample-specific observations, not universal specifications. Clarified that retinol-pathway annotation is metabolic potential, not proof of vitamin A delivery or clinical benefit.
-- Added SRC-122 to ASM-GAP-026's source list as contextual technical evidence; it does not substitute for GI case statements/maps/producer lists. Gap remains Open.
+- Added SRC-046 to ASM-GAP-026's source list as contextual technical evidence; it does not substitute for GI case statements/maps/producer lists. Gap remains Open.
 - Current source-register count: 122 rows (header excluded); Assam beverage count and place rows not changed in this pass.
 
+
+
+## 17 December 2026 — Jou Bidwi multi-omics source-ID deduplication
+
+- Reconciled SRC-046 and SRC-122 against DOI 10.1186/s13568-026-02062-0, title, authors and journal metadata. They are the same Das, Medhi & Tamang (2026) AMB Express article, not independent studies.
+- Retained SRC-046 as the canonical record because its source entry contains the more complete sample-design, data-availability and interpretation cautions. Marked SRC-122 as a duplicate alias; new citations should use SRC-046 only.
+- Corrected ASM-GAP-026 to cite SRC-046 and removed the erroneous SRC-122 reference from ASM-GAP-055, whose subject is the separate 2021 heavy-metal paper SRC-125.
+- Reconfirmed the key locality boundary: the Jou Bidwi sample was one household batch collected at Kaljar, Baksa. The study's technical triplicates are not independent household batches, and the article does not establish that its sample is identical to the GI-registered Maibra Jou Bidwi.
+- No new beverage/place row or GI specification claim created. ASM-GAP-026 remains Open.
+
+Sources: SRC-046; SRC-125; official IP India application records 968–970.
 
 ## 2026-10-25 — Bodo beverage field-methodology audit (SRC-123)
 - Added Deka, Basumatary and Deka (2025), *Journal of Ethnic Foods*, a peer-reviewed field/methodology article on Bodo cereal- and fruit-based beverages.
