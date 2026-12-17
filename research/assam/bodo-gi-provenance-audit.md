@@ -112,3 +112,33 @@ Official pages:
 **Interpretation:** these are verified registry display entries and useful leads for document-level comparison. They are not independent confirmation that brewing occurs at the addresses, nor that each product is produced at every shared address. In particular, the different Palashbari listing across applications is a reason to inspect the original producer lists and Statements of Case rather than infer product distribution from the live authorized-user table.
 
 The official pages still list the Statement of Case and producers list as downloadable PDFs, but the web-readable page exposes the same generic PDF image link for multiple document rows; the underlying files could not be individually extracted in this pass. No locality/production row was added, no GI boundary was inferred, and ASM-GAP-026 remains open.
+
+
+## Live registry re-check and correction — 2026-12-17
+
+The three official application-detail pages were re-opened on 17 December 2026. Their registration metadata remains unchanged: applications 968, 969 and 970 are Registered; certificates 648, 649 and 650 respectively; all three list Assam as the geographical area and 28 August 2032 as the registration-validity end date. The applicant remains the Bodo Geographical Indication (G.I) Board, with the registry applicant address in Tengapara, Kokrajhar.
+
+### Authorized-user register as displayed on 17 December 2026
+
+| Address string (verbatim core locality) | Jou Gwran (968) | Jou Gishi (969) | Maibra Jou Bidwi (970) |
+|---|---|---|---|
+| Deborbill, Amteka Bazar / Amguri | Listed | Listed | Listed |
+| West Dangarkutti, Dotoma / Dotma | Listed | Listed | Listed |
+| Batabari | Listed | Listed | Listed |
+| Palashbari / Polashbari | Listed | Not listed | Listed |
+| Tengajhar, Goreswar / Naokata | Listed | Listed | Listed |
+
+The live page displays five authorized-user rows for application 968, four for 969, and five for 970. The individual rows show that the same named users/address clusters recur across applications, but an authorized-user address is not itself evidence of a production site, production volume, current brewing activity, or the full GI production area.
+
+**Correction to the 2026-10-23 table above:** Palashbari / Polashbari is listed for applications **968 and 970**, not only 970. The earlier table omitted the 968 entry. The additional Tengajhar row is now visible on all three application pages. This correction concerns registry-address presence only; it does not create or upgrade any beverage-place production record.
+
+### Document inventory re-check
+
+The live registry pages still list the 29 August 2022 Statement of Case for each application and the 13 February 2023 Producers List. The Statement of Case appears as item 24 for 968 and 969 and item 23 for 970. The Producers List appears as item 18 for 968 and 969 and item 17 for 970. The portal's rendered PDF control again resolves in this retrieval environment to a generic PDF icon rather than the underlying document, so no Statement of Case, producers list, map, or specification text was extracted. No claims about product ingredients, process definitions, producer counts, or GI boundary beyond the registry's state-level field are added.
+
+**Status:** primary specification extraction remains open under ASM-GAP-026. Next useful action is to obtain the actual PDFs through the Registry or applicant, then compare document-page evidence with SRC-081 and the current beverage records. Do not close the GI specification gap on the basis of metadata or authorized-user addresses.
+
+Official registry pages rechecked:
+- https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/968
+- https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/969
+- https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/970
