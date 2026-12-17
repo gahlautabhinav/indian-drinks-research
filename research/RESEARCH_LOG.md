@@ -1382,3 +1382,13 @@ Sources: SRC-366; SRC-367; https://www.academia.edu/32918561/Phytoresources_from
 - Added SRC-370 and updated the SRC-138 plant evidence audit. No Piper-to-Judima edge, village-level Piper collection locality, or JA-code crosswalk created. ASM-GAP-002 and ASM-GAP-061 remain Open. No contact made.
 
 Source: SRC-370; https://opensciencepublications.com/fulltextarticles/JPSR-2349-2805-8-206.html.
+
+
+## 17 December 2026 — Bodo Jou GI registry re-check and authorized-user crosswalk correction
+
+- Re-opened the official IP India detail pages for applications 968 (Bodo Jou Gwran), 969 (Bodo Jou Gishi) and 970 (Bodo Maibra Jou Bidwi). All three remain Registered; certificate numbers 648, 649 and 650 respectively; state-level geographical-area field remains Assam; validity end date remains 28 August 2032.
+- Rechecked the current authorized-user tables: 968 displays five rows, 969 four, and 970 five. Deborbill/Amteka Bazar/Amguri, West Dangarkutti/Dotoma-Dotma, Batabari and Tengajhar/Goreswar-Naokata appear across all three; Palashbari/Polashbari appears for 968 and 970, not 969.
+- Corrected the older 23 October 2026 crosswalk in `research/assam/bodo-gi-provenance-audit.md`: it had omitted Palashbari from 968 and had not included the Tengajhar rows. These remain authorized-user address leads only, not verified production villages or evidence of current production.
+- Confirmed that each page still lists its Statement of Case and Producers List, but the portal's document controls again exposed only the generic PDF icon in this retrieval environment. No PDF text, producer list, map or detailed specification was extracted. ASM-GAP-026 remains Open; no beverage or place row was changed.
+
+Sources: official IP India application pages 968, 969 and 970 (links recorded in the Bodo GI provenance audit).
